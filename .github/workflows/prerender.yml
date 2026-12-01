@@ -1,0 +1,68 @@
+# Pré-rendu des dates dans index.html (+ llms.txt et sitemap.xml)
+#
+# Pourquoi : Google, Bing et les IA (ChatGPT, Claude, Perplexity…) ne lisent pas
+# toujours le JavaScript. Ce workflow écrit les dates de dates.json directement dans
+# le HTML, pour que les lieux joués (la preuve « DJ à Nantes / en Vendée ») soient lus.
+#
+# Quand :
+# - à chaque commit qui touche les dates (ARTIST Studio) ou le rendu ;
+# - chaque nuit, pour faire passer les dates de la veille dans l'historique ;
+# - à la main depuis l'onglet Actions (« Run workflow »).
+# Il ne commite que si quelque chose a changé. dates.json n'est jamais modifié.
+name: Pré-rendu des dates
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - dates.json
+      - venues.json
+      - index.html
+      - dates-render.js
+      - tools/prerender.js
+  schedule:
+    - cron: '30 3 * * *'   # 4 h 30 (hiver) / 5 h 30 (été), heure de Paris
+  workflow_dispatch:
+
+permissions:
+  contents: write   # commiter index.html, llms.txt, sitemap.xml
+  pages: write      # relancer la publication GitHub Pages
+
+concurrency:
+  group: prerender
+  cancel-in-progress: false
+
+jobs:
+  prerender:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Pré-rendu
+        run: node tools/prerender.js
+
+      - name: Commit et push si quelque chose a changé
+        id: commit
+        run: |
+          if git diff --quiet; then
+            echo "Rien à mettre à jour."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html llms.txt sitemap.xml
+          git commit -m "Pré-rendu des dates (auto)"
+          git pull --rebase origin main
+          git push origin HEAD:main
+          echo "pushed=1" >> "$GITHUB_OUTPUT"
+
+      # Un push fait par le workflow ne relance pas toujours GitHub Pages : on le demande.
+      - name: Relancer la publication GitHub Pages
+        if: steps.commit.outputs.pushed == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || echo "Publication déjà lancée par GitHub."

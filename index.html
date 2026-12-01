@@ -32,10 +32,10 @@
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
 <link rel="preload" href="assets/fonts/Archivo-Expanded-Black.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/Coolvetica-Rg-Cond.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=20261124">
-<link rel="stylesheet" href="gallery.css?v=20261124">
-<link rel="stylesheet" href="dates.css?v=20261124">
-<link rel="stylesheet" href="pro.css?v=20261124">
+<link rel="stylesheet" href="style.css?v=20261201">
+<link rel="stylesheet" href="gallery.css?v=20261201">
+<link rel="stylesheet" href="dates.css?v=20261201">
+<link rel="stylesheet" href="pro.css?v=20261201">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -45,6 +45,8 @@
       "@id": "https://djaidn.fr/#website",
       "url": "https://djaidn.fr/",
       "name": "AIDN",
+      "alternateName": "DJ AIDN",
+      "publisher": { "@id": "https://djaidn.fr/#aidn" },
       "inLanguage": "fr-FR"
     },
     {
@@ -61,10 +63,25 @@
       "@type": "Person",
       "@id": "https://djaidn.fr/#aidn",
       "name": "AIDN",
+      "alternateName": ["DJ AIDN", "AIDN DJ"],
       "url": "https://djaidn.fr/",
-      "image": "https://djaidn.fr/assets/AIDNwLogo.png",
+      "image": ["https://djaidn.fr/assets/bio-live.jpg", "https://djaidn.fr/assets/AIDNwLogo.png"],
       "jobTitle": ["DJ", "Producteur de musique"],
-      "description": "DJ et producteur originaire de Vendée, disponible pour des événements à Nantes, en Vendée et dans l’Ouest.",
+      "description": "DJ et producteur originaire de Vendée, disponible pour des événements à Nantes, en Vendée et dans l’Ouest : bars, clubs, campings et soirées privées.",
+      "homeLocation": { "@type": "AdministrativeArea", "name": "Vendée" },
+      "email": "contact@djaidn.fr",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "booking",
+        "email": "contact@djaidn.fr",
+        "availableLanguage": "fr",
+        "areaServed": [
+          { "@type": "City", "name": "Nantes" },
+          { "@type": "AdministrativeArea", "name": "Vendée" },
+          { "@type": "AdministrativeArea", "name": "Loire-Atlantique" },
+          { "@type": "AdministrativeArea", "name": "Pays de la Loire" }
+        ]
+      },
       "knowsAbout": [
         "DJ",
         "Production musicale",
@@ -78,11 +95,6 @@
         "Hard techno",
         "Open format"
       ],
-      "areaServed": [
-        { "@type": "City", "name": "Nantes" },
-        { "@type": "AdministrativeArea", "name": "Vendée" },
-        { "@type": "AdministrativeArea", "name": "Pays de la Loire" }
-      ],
       "sameAs": [
         "https://www.instagram.com/aidn1dj",
         "https://www.tiktok.com/@dj_aidn",
@@ -92,15 +104,116 @@
     {
       "@type": "Service",
       "@id": "https://djaidn.fr/#booking",
-      "name": "Booking DJ AIDN",
+      "name": "Booking DJ AIDN : DJ à Nantes et en Vendée",
       "serviceType": "Prestation DJ pour événements",
+      "description": "Prestation DJ pour bars, clubs, campings et soirées privées à Nantes, en Vendée et dans l’Ouest : rap, hip-hop, afro, amapiano, shatta, trap, dancehall, hard techno et open format. Sur devis.",
       "provider": { "@id": "https://djaidn.fr/#aidn" },
       "areaServed": [
         { "@type": "City", "name": "Nantes" },
         { "@type": "AdministrativeArea", "name": "Vendée" },
+        { "@type": "AdministrativeArea", "name": "Loire-Atlantique" },
         { "@type": "AdministrativeArea", "name": "Pays de la Loire" }
       ],
       "url": "https://djaidn.fr/#booking"
+    }
+  ]
+}
+</script>
+<!-- Généré par tools/prerender.js (GitHub Actions) : prochaines dates depuis dates.json, FAQ depuis la section #faq -->
+<script type="application/ld+json" id="events-ld">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MusicEvent",
+      "name": "AIDN en DJ set - New Factory, Nantes",
+      "description": "DJ set d’AIDN, DJ et producteur de Vendée, à New Factory (Nantes) : rap, hip-hop, afro, amapiano, shatta, trap, dancehall, hard techno et open format.",
+      "startDate": "2026-12-11T00:00+01:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "location": {
+        "@type": "Place",
+        "name": "New Factory",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Nantes",
+          "addressCountry": "FR"
+        }
+      },
+      "performer": {
+        "@id": "https://djaidn.fr/#aidn",
+        "@type": "Person",
+        "name": "AIDN",
+        "url": "https://djaidn.fr/"
+      },
+      "image": "https://djaidn.fr/assets/og-aidn.jpg",
+      "url": "https://djaidn.fr/#dates",
+      "endDate": "2026-12-11T01:30+01:00"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json" id="faq-ld">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://djaidn.fr/#faq",
+  "url": "https://djaidn.fr/#faq",
+  "inLanguage": "fr-FR",
+  "isPartOf": {
+    "@id": "https://djaidn.fr/#website"
+  },
+  "about": {
+    "@id": "https://djaidn.fr/#aidn"
+  },
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Qui est AIDN ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "AIDN est un DJ et producteur originaire de Vendée, autodidacte, qui joue à Nantes, en Vendée et dans l’Ouest. Il mixe rap, hip-hop, afro, amapiano, shatta, trap, dancehall et hard techno en open format, et produit ses propres remix et edits."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Où AIDN peut-il jouer ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "À Nantes et alentours, en Vendée et plus largement dans l’Ouest (Loire-Atlantique, Pays de la Loire), en semaine comme le week-end."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Pour quels événements réserver AIDN ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Bars, clubs, campings et soirées privées. Le set s’adapte au lieu et à son public, avec une approche open format."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Comment réserver AIDN et obtenir un devis ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Par e-mail à contact@djaidn.fr ou en message privé sur Instagram (@aidn1dj), en précisant la date, le lieu et le type d’événement. Contact 7j/7, devis rapide."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "De quel matériel AIDN a-t-il besoin ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Idéalement une table de mixage Pioneer DJM (S11, S7, A9 ou 900NXS) et deux platines CDJ 2000NXS ou plus récentes, sinon un contrôleur DJ Pioneer. AIDN apporte son PC, son casque et joue sur Serato DJ Pro. Le rider complet est dans la section Booking."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Où écouter AIDN ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ses remix et edits sont sur la page Musique, ses extraits de mix sur Instagram (@aidn1dj) et TikTok (@dj_aidn), et ses sons sur SoundCloud (aidn_off)."
+      }
     }
   ]
 }
@@ -161,7 +274,7 @@
   <!-- ===== HERO ===== -->
   <section class="hero">
     <p class="tag">Presskit 2026 · DJ &amp; producteur · Nantes · Vendée<span id="hf" hidden></span></p>
-    <h1><img class="hero-art" src="assets/AIDN_2.jpg" alt="AIDN, DJ &amp; producer à Nantes et en Vendée"></h1>
+    <h1><img class="hero-art" src="assets/AIDN_2.jpg" alt="AIDN, DJ et producteur à Nantes et en Vendée" width="1600" height="900"></h1>
     <p class="hero-sub">DJ en Vendée et à Nantes : rap, hip-hop, afro, amapiano, shatta, trap, dancehall, hard techno et open format. Un set qui lit la salle et ne lâche rien jusqu’au dernier titre.</p>
 
     <!-- Double parcours : chacun trouve sa porte en 1 clic -->
@@ -207,6 +320,7 @@
     <p class="tag">02 - Informations pratiques</p>
     <h2 class="chrome">Booking</h2>
     <p>Disponible pour des dates en <strong>Vendée</strong>, à <strong>Nantes &amp; alentours</strong>, en semaine comme le week-end. Contact 7j/7.</p>
+    <p><strong>Bars, clubs, campings, soirées privées</strong> : le set s’adapte au lieu et à son public.</p>
     <a class="btn" href="mailto:contact@djaidn.fr?subject=Demande%20de%20booking%20DJ%20AIDN">Demander un devis pour votre événement ↗</a>
     <details class="rider">
       <summary>Rider technique</summary>
@@ -238,22 +352,34 @@
 
   <section class="stub reveal" id="dates" aria-labelledby="dates-title">
     <p class="tag">03 - Agenda</p>
-    <h2 class="chrome">Dates</h2>
+    <h2 class="chrome" id="dates-title">Dates</h2>
 
     <!-- En-tête de tableau purement visuel (affiché seulement s'il y a des dates à venir) -->
-    <div class="agenda-head" id="dates-head" aria-hidden="true" hidden>
+    <div class="agenda-head" id="dates-head" aria-hidden="true">
       <span></span><span>Date</span><span>Lieu</span><span>Horaires</span><span>Carte</span>
     </div>
-    <ul class="agenda" id="dates-list"></ul>
-    <p class="agenda-note" id="dates-note" role="status">Chargement des dates…</p>
+    <ul class="agenda" id="dates-list">
+      <li><a class="date-card is-next" href="https://www.instagram.com/newfactory_nantes/" target="_blank" rel="noopener noreferrer"><span class="dc-rail dc-flag">Prochaine date</span><time class="dc-date" datetime="2026-12-11"><b>11</b><span>Déc / Ven</span></time><div class="dc-venue"><strong class="dc-name"><span class="dc-marq" style="--len:11"><span>New Factory</span><span aria-hidden="true">New Factory</span></span></strong><span class="dc-city">Nantes</span></div><div class="dc-hours"><b>00:00 – 01:30</b><span>1 h 30 de set</span></div><span class="dc-go"><span class="dc-go-l">Instagram <i aria-hidden="true">↗</i></span></span><span class="sr">, ouvrir la page du lieu (nouvel onglet)</span></a></li>
+    </ul>
+    <p class="agenda-note" id="dates-note" role="status">D'autres dates arrivent</p>
 
     <!-- Historique : frise verticale, de la 1re date à la plus récente.
          Un fil néon se trace au scroll et allume chaque lieu (voir initTrail dans script.js). -->
-    <div class="archive" id="dates-history" hidden>
+    <div class="archive" id="dates-history">
       <h3 class="archive-title">Déjà joué ici</h3>
       <div class="trail" id="history-trail">
         <span class="trail-wire" aria-hidden="true"><i class="trail-fill"></i><i class="trail-head"></i></span>
-        <ol class="trail-list" id="history-list"></ol>
+        <ol class="trail-list" id="history-list">
+          <li class="stop"><a class="stop-link" href="https://www.google.com/maps/place/Aloa+Vacances+-+Camping+l&#39;Oc%C3%A9an/@46.8006508,-2.0793641,16z/data=!4m9!3m8!1s0x4804fd78fd3c6fb1:0x98703c0fd6fc7626!5m2!4m1!1i2!8m2!3d46.7999061!4d-2.0781209!16s%2Fg%2F1tfsgshr?entry=ttu&amp;g_ep=EgoyMDI2MTEwNC4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer"><span class="stop-node" aria-hidden="true"></span><time class="stop-date" datetime="2026-08-05">05 août 2026</time><strong class="stop-venue">Camping L’Ocean</strong><span class="stop-meta"><span class="stop-city">Saint-Jean-de-Monts</span><span class="stop-go">Site <i aria-hidden="true">↗</i></span></span><span class="sr"> : ouvrir la page du lieu (nouvel onglet)</span></a></li>
+          <li class="stop"><a class="stop-link" href="https://www.instagram.com/australian.nantes/" target="_blank" rel="noopener noreferrer"><span class="stop-node" aria-hidden="true"></span><time class="stop-date" datetime="2026-09-17">17 septembre 2026</time><strong class="stop-venue">Australian Cafe</strong><span class="stop-meta"><span class="stop-city">Nantes</span><span class="stop-go">Instagram <i aria-hidden="true">↗</i></span></span><span class="sr"> : ouvrir la page du lieu (nouvel onglet)</span></a></li>
+          <li class="stop"><a class="stop-link" href="https://www.instagram.com/maximoclub/" target="_blank" rel="noopener noreferrer"><span class="stop-node" aria-hidden="true"></span><time class="stop-date" datetime="2026-10-08">08 octobre 2026</time><strong class="stop-venue">Maximo Club</strong><span class="stop-meta"><span class="stop-city">Nantes</span><span class="stop-go">Instagram <i aria-hidden="true">↗</i></span></span><span class="sr"> : ouvrir la page du lieu (nouvel onglet)</span></a></li>
+          <li class="stop"><a class="stop-link" href="https://www.detroit-nantes.com/" target="_blank" rel="noopener noreferrer"><span class="stop-node" aria-hidden="true"></span><time class="stop-date" datetime="2026-10-15">15 octobre 2026</time><strong class="stop-venue">D3</strong><span class="stop-meta"><span class="stop-city">Nantes</span><span class="stop-go">Site <i aria-hidden="true">↗</i></span></span><span class="sr"> : ouvrir la page du lieu (nouvel onglet)</span></a></li>
+          <li class="stop"><a class="stop-link" href="https://www.instagram.com/waxbarnantes/" target="_blank" rel="noopener noreferrer"><span class="stop-node" aria-hidden="true"></span><time class="stop-date" datetime="2026-10-22">22 octobre 2026</time><strong class="stop-venue">WAX BAR</strong><span class="stop-meta"><span class="stop-city">Nantes</span><span class="stop-go">Instagram <i aria-hidden="true">↗</i></span></span><span class="sr"> : ouvrir la page du lieu (nouvel onglet)</span></a></li>
+          <li class="stop"><a class="stop-link" href="https://www.detroit-nantes.com/" target="_blank" rel="noopener noreferrer"><span class="stop-node" aria-hidden="true"></span><time class="stop-date" datetime="2026-11-05">05 novembre 2026</time><strong class="stop-venue">D3</strong><span class="stop-meta"><span class="stop-city">Nantes</span><span class="stop-go">Site <i aria-hidden="true">↗</i></span><span class="stop-badge">Re-booké</span></span><span class="sr"> : ouvrir la page du lieu (nouvel onglet)</span></a></li>
+          <li class="stop"><a class="stop-link" href="https://www.detroit-nantes.com/" target="_blank" rel="noopener noreferrer"><span class="stop-node" aria-hidden="true"></span><time class="stop-date" datetime="2026-11-12">12 novembre 2026</time><strong class="stop-venue">D3 X MT2E</strong><span class="stop-meta"><span class="stop-city">Nantes</span><span class="stop-go">Site <i aria-hidden="true">↗</i></span></span><span class="sr"> : ouvrir la page du lieu (nouvel onglet)</span></a></li>
+          <li class="stop"><a class="stop-link" href="https://www.instagram.com/australian.nantes/" target="_blank" rel="noopener noreferrer"><span class="stop-node" aria-hidden="true"></span><time class="stop-date" datetime="2026-11-19">19 novembre 2026</time><strong class="stop-venue">Australian Cafe</strong><span class="stop-meta"><span class="stop-city">Nantes</span><span class="stop-go">Instagram <i aria-hidden="true">↗</i></span><span class="stop-badge">Re-booké</span></span><span class="sr"> : ouvrir la page du lieu (nouvel onglet)</span></a></li>
+          <li class="stop stop-end"><a class="stop-link" href="mailto:contact@djaidn.fr?subject=Demande%20de%20booking%20DJ%20AIDN"><span class="stop-node" aria-hidden="true"></span><span class="stop-date">Prochaine étape</span><strong class="stop-venue">Ton événement</strong><span class="stop-meta"><span class="stop-go">Demander un devis ↗</span></span></a></li>
+        </ol>
       </div>
     </div>
   </section>
@@ -291,8 +417,41 @@
     </button>
   </section>
 
+  <!-- FAQ : réponses courtes et factuelles, reprises en données structurées (faq-ld)
+       par tools/prerender.js. Pas de lieux ni de dates ici : ils vivent dans la section Dates. -->
+  <section class="stub reveal" id="faq">
+    <p class="tag">05 - Questions fréquentes</p>
+    <h2 class="chrome">FAQ</h2>
+    <div class="faq">
+      <details class="faq-item">
+        <summary>Qui est AIDN ?</summary>
+        <p>AIDN est un DJ et producteur originaire de Vendée, autodidacte, qui joue à Nantes, en Vendée et dans l’Ouest. Il mixe rap, hip-hop, afro, amapiano, shatta, trap, dancehall et hard techno en open format, et produit ses propres remix et edits.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Où AIDN peut-il jouer ?</summary>
+        <p>À Nantes et alentours, en Vendée et plus largement dans l’Ouest (Loire-Atlantique, Pays de la Loire), en semaine comme le week-end.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Pour quels événements réserver AIDN ?</summary>
+        <p>Bars, clubs, campings et soirées privées. Le set s’adapte au lieu et à son public, avec une approche open format.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Comment réserver AIDN et obtenir un devis ?</summary>
+        <p>Par e-mail à <a href="mailto:contact@djaidn.fr?subject=Demande%20de%20booking%20DJ%20AIDN">contact@djaidn.fr</a> ou en message privé sur Instagram (<a href="https://www.instagram.com/aidn1dj" target="_blank" rel="noopener">@aidn1dj</a>), en précisant la date, le lieu et le type d’événement. Contact 7j/7, devis rapide.</p>
+      </details>
+      <details class="faq-item">
+        <summary>De quel matériel AIDN a-t-il besoin ?</summary>
+        <p>Idéalement une table de mixage Pioneer DJM (S11, S7, A9 ou 900NXS) et deux platines CDJ 2000NXS ou plus récentes, sinon un contrôleur DJ Pioneer. AIDN apporte son PC, son casque et joue sur Serato DJ Pro. Le rider complet est dans la section <a href="#booking">Booking</a>.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Où écouter AIDN ?</summary>
+        <p>Ses remix et edits sont sur la page <a href="musique.html">Musique</a>, ses extraits de mix sur Instagram (@aidn1dj) et TikTok (@dj_aidn), et ses sons sur SoundCloud (aidn_off).</p>
+      </details>
+    </div>
+  </section>
+
   <section class="stub reveal" id="contact">
-    <p class="tag">05 - Réserver une date</p>
+    <p class="tag">06 - Réserver une date</p>
     <h2 class="chrome">Contact</h2>
     <a class="mail" href="mailto:contact@djaidn.fr">contact@djaidn.fr ↗</a>
     <ul class="socials">
@@ -310,7 +469,8 @@
 </footer>
 </div><!-- /siteWrap -->
 
-<script src="script.js?v=20261124" defer></script>
-<script src="gallery.js?v=20261124" defer></script>
+<script src="dates-render.js?v=20261201" defer></script>
+<script src="script.js?v=20261201" defer></script>
+<script src="gallery.js?v=20261201" defer></script>
 </body>
 </html>

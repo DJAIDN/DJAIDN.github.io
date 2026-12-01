@@ -158,3 +158,15 @@ footer{position:relative;overflow:hidden;padding-top:36px}
 .agenda>li:nth-child(3) .date-card{--n:2}
 .agenda>li:nth-child(4) .date-card{--n:3}
 @media (prefers-reduced-motion:reduce){.reveal.in .agenda>li .date-card{animation:none}}
+
+/* ---------- FAQ : même fiche que le rider, une question par ligne ---------- */
+.faq{width:100%;border-top:1px solid rgba(255,238,246,.18)}
+.faq-item{border-bottom:1px solid rgba(255,238,246,.18)}
+.faq-item summary{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:56px;padding:12px 0;list-style:none;cursor:pointer;font:400 clamp(1.2rem,2.6vw,1.6rem)/1.15 var(--cond);text-transform:uppercase;color:var(--pale)}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{content:"+";flex:none;font:400 1.6rem/1 var(--mono);color:var(--pink);transition:transform .25s var(--ease)}
+.faq-item[open] summary::after{transform:rotate(45deg)}
+.faq-item summary:hover,.faq-item summary:focus-visible{color:var(--pink)}
+.faq-item p{margin:0 0 18px}
+.faq-item a{color:var(--pale);text-decoration:underline;text-underline-offset:3px}
+@media (prefers-reduced-motion:reduce){.faq-item summary::after{transition:none}}
